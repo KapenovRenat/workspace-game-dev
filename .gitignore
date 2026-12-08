@@ -1,0 +1,10 @@
+# Тяжёлые файлы не в git (перенос: бэкап или Git LFS)
+*.blend
+*.blend[0-9]*
+*.fbx
+library/
+projects/
+ue-plugins/sandbox/
+Binaries/
+Intermediate/
+__pycache__/
