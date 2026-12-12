@@ -3,7 +3,7 @@
 *.blend[0-9]*
 *.fbx
 library/
-projects/
+projects/**/data/
 ue-plugins/sandbox/
 Binaries/
 Intermediate/
